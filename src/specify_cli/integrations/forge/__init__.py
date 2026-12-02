@@ -77,7 +77,7 @@ class ForgeIntegration(MarkdownIntegration):
         "name": "Forge",
         "folder": ".forge/",
         "commands_subdir": "commands",
-        "install_url": "https://forgecode.dev/docs/",
+        "install_url": "https://github.com/tailcallhq/forgecode#installation",
         "requires_cli": True,
     }
     registrar_config = {
